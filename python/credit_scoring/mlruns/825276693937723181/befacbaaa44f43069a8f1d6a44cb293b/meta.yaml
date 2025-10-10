@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/lindo/Documents/Workspace/aither_services/python/credit_scoring/mlruns/825276693937723181/befacbaaa44f43069a8f1d6a44cb293b/artifacts
+end_time: 1759861096514
+entry_point_name: ''
+experiment_id: '825276693937723181'
+lifecycle_stage: active
+run_id: befacbaaa44f43069a8f1d6a44cb293b
+run_name: credit_scoring-training_config-german_credit_risk_v130
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759861065483
+status: 3
+tags: []
+user_id: lindo

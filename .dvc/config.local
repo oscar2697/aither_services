@@ -1,0 +1,4 @@
+['remote "aither_services_storage"']
+    auth = basic
+    user = oscar2697
+    password = 08c8f3e49f18f9abd4eaa26691a0406aaf031a12

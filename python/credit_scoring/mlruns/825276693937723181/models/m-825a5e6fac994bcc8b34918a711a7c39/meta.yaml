@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/lindo/Documents/Workspace/aither_services/python/credit_scoring/mlruns/825276693937723181/models/m-825a5e6fac994bcc8b34918a711a7c39/artifacts
+creation_timestamp: 1759860347314
+experiment_id: '825276693937723181'
+last_updated_timestamp: 1759860349212
+model_id: m-825a5e6fac994bcc8b34918a711a7c39
+model_type: null
+name: model
+source_run_id: c5a588f486bf4285a285b4e701042f8c
+status: 2
+status_message: null
